@@ -174,6 +174,9 @@ figcaption b{color:var(--ink);font-weight:600}
 .feature .stage{position:relative;margin:0 18px 18px 0}
 .feature .stage::before{content:"";position:absolute;inset:18px -18px -18px 18px;background:var(--red);border-radius:6px}
 .feature .media.v{width:min(360px,80vw)}
+.feature.rev{grid-template-columns:1fr auto}
+.feature.rev .stage{margin:0 0 18px 18px}
+.feature.rev .stage::before{inset:18px 18px -18px -18px;background:var(--blue)}
 .feature .txt h3{font-size:clamp(1.4rem,3vw,1.9rem);margin-bottom:14px}
 .feature .txt p{max-width:46ch;margin-bottom:12px}
 .list{list-style:none;margin-top:18px;border-top:1px solid var(--line)}
@@ -274,6 +277,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   .feature .stage{margin:0 14px 14px 0}
   .feature .stage::before{inset:14px -14px -14px 14px}
   .feature .media.v{width:100%;max-width:none;max-height:none}
+  .feature.rev{grid-template-columns:1fr}
+  .feature.rev .stage{order:-1;margin:0 14px 14px 0}
+  .feature.rev .stage::before{inset:14px -14px -14px 14px}
   .g2{grid-template-columns:1fr}
   .g3{grid-template-columns:1fr}
   .media.v{max-width:none}
@@ -300,6 +306,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <a class="brand" href="#top">C<span>arlos </span>V<span>illoria</span><i>.</i></a>
     <ul>
       <li><a href="#video">Vídeo CV</a></li>
+      <li><a href="#georgia">Georgia y la UE</a></li>
       <li><a href="#yo">Yo</a></li>
       <li><a href="#estudios">Estudios</a></li>
       <li><a href="#euro">Generación €uro</a></li>
@@ -369,10 +376,39 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </section>
 
-<!-- ================= 2 · YO ================= -->
+<!-- ================= 2 · PROYECTO DESTACADO: GEORGIA Y LA UE ================= -->
+<section id="georgia">
+  <div class="wrap">
+    <div class="sec-head"><span class="num mono">02</span><h2>Georgia y la UE</h2></div>
+    <div class="feature rev">
+      <div class="txt">
+        <span class="tag mono">Proyecto destacado · Geopolítica + IA</span>
+        <h3>De investigar con IA a producir un vídeo</h3>
+        <p>Vídeo vertical de 92 segundos sobre la situación política de Georgia y su relación con la Unión Europea. Lo hice de principio a fin con IA: primero investigué y contrasté fuentes con mi asistente geopolítico, y después llevé el guion a una pieza animada con mapas, datos y voz.</p>
+        <p>Revisé quince páginas, entre instituciones y medios internacionales y regionales. Descarté los datos poco sólidos y añadí la postura del Gobierno georgiano para mantener el equilibrio informativo.</p>
+        <ul class="list">
+          <li><span class="mono">Fuentes</span>Comisión Europea, Human Rights Watch, CFR, Al Jazeera, Georgia Today, OC Media y más</li>
+          <li><span class="mono">Montaje</span>Remotion, mapas animados con Mapbox, voz de ElevenLabs y Claude Code</li>
+          <li><span class="mono">Versión</span>Tres iteraciones hasta la definitiva; la primera duraba casi 3 minutos</li>
+          <li><span class="mono">Mi papel</span>Guion, criterio y revisión de cada versión antes de renderizar</li>
+        </ul>
+        <div class="btns">
+          <a class="btn" href="assets/docs/memoria-georgia-ue.pdf" target="_blank" rel="noopener">Leer la memoria del proyecto (PDF)</a>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="media v">
+          <video controls playsinline preload="metadata" poster="assets/img/georgia-ue-poster.jpg" src="assets/videos/georgia-ue.mp4" aria-label="Vídeo sobre Georgia y la Unión Europea, 92 segundos"></video>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3 · YO ================= -->
 <section id="yo">
   <div class="wrap">
-    <div class="sec-head"><span class="num mono">02</span><h2>Yo</h2></div>
+    <div class="sec-head"><span class="num mono">03</span><h2>Yo</h2></div>
     <div class="split yo">
       <div>
         <div class="prose rv-group">
@@ -414,7 +450,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <!-- ================= 3 · ESTUDIOS ================= -->
 <section id="estudios">
   <div class="wrap">
-    <div class="sec-head"><span class="num mono">03</span><h2>Estudios</h2></div>
+    <div class="sec-head"><span class="num mono">04</span><h2>Estudios</h2></div>
     <div class="split">
       <div class="tl">
         <span class="rail" aria-hidden="true"></span><span class="fill" aria-hidden="true"></span>
@@ -469,7 +505,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <!-- ================= 4 · GENERACIÓN €URO ================= -->
 <section id="euro">
   <div class="wrap">
-    <div class="sec-head"><span class="num mono">04</span><h2>Concurso Generación €uro</h2></div>
+    <div class="sec-head"><span class="num mono">05</span><h2>Concurso Generación €uro</h2></div>
     <span class="kicker mono">13.ª edición · 2023-2024 · IES Fray Luis de León (Salamanca)</span>
 
     <div class="prestige rv">
@@ -533,10 +569,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </section>
 
-<!-- ================= 5 · EXPERIENCIA ================= -->
+<!-- ================= 6 · EXPERIENCIA ================= -->
 <section id="experiencia">
   <div class="wrap">
-    <div class="sec-head"><span class="num mono">05</span><h2>Experiencia</h2></div>
+    <div class="sec-head"><span class="num mono">06</span><h2>Experiencia</h2></div>
     <div class="split">
       <div class="tl">
         <span class="rail" aria-hidden="true"></span><span class="fill" aria-hidden="true"></span>
@@ -557,10 +593,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </section>
 
-<!-- ================= 6 · PROYECTOS CON IA ================= -->
+<!-- ================= 7 · PROYECTOS CON IA ================= -->
 <section id="proyectos">
   <div class="wrap">
-    <div class="sec-head"><span class="num mono">06</span><h2>Proyectos con IA</h2></div>
+    <div class="sec-head"><span class="num mono">07</span><h2>Proyectos con IA</h2></div>
     <div class="split rev" style="align-items:center">
       <figure class="photo tall rv" style="justify-self:start;width:min(100%,300px)">
         <span class="blk" aria-hidden="true"></span>
@@ -625,10 +661,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </section>
 
-<!-- ================= 7 · CONTACTO ================= -->
+<!-- ================= 8 · CONTACTO ================= -->
 <section id="contacto" class="contact" style="border-bottom:0">
   <div class="wrap">
-    <div class="sec-head"><span class="num mono">07</span><h2>Contacto</h2></div>
+    <div class="sec-head"><span class="num mono">08</span><h2>Contacto</h2></div>
     <h2 class="big rv">¿Hablamos? <em>Escríbeme.</em></h2>
     <div class="prose rv"><p>Busco un equipo donde aprender rápido y aportar desde el primer día. Me encantaría trabajar en puestos como estos:</p></div>
     <ul class="roles rv-group">
@@ -773,8 +809,10 @@ document.addEventListener('DOMContentLoaded', function(){
       if (el.parentNode.closest('.rv-group') && el.parentNode.classList.contains('rv-group')) return;
       gsap.from(el, {y:32, opacity:0, duration:.8, ease:E, clearProps:'transform,opacity', scrollTrigger:{trigger:el, start:'top 88%', once:true}});
     });
-    gsap.from('.feature .stage', {y:40, opacity:0, duration:.9, ease:E, scrollTrigger:{trigger:'.feature', start:'top 80%', once:true}});
-    gsap.from('.feature .txt > *', {x:24, opacity:0, duration:.7, ease:E, stagger:.08, scrollTrigger:{trigger:'.feature', start:'top 75%', once:true}});
+    document.querySelectorAll('.feature').forEach(f => {
+      gsap.from(f.querySelector('.stage'), {y:40, opacity:0, duration:.9, ease:E, scrollTrigger:{trigger:f, start:'top 80%', once:true}});
+      gsap.from(f.querySelectorAll('.txt > *'), {x:24, opacity:0, duration:.7, ease:E, stagger:.08, scrollTrigger:{trigger:f, start:'top 75%', once:true}});
+    });
 
     /* Contadores */
     gsap.utils.toArray('.count').forEach(el => {
